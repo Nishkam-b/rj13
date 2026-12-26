@@ -1,1 +1,0 @@
-export{i as default}from"./react-three-rapier.esm-Da3Qq-ba.js";
